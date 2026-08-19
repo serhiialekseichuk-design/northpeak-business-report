@@ -10,9 +10,9 @@ Unlike a hand-built Word document, this report is generated entirely from code �
 - Business report structure: executive summary, financials, sales, customer analytics, operations, strategy, risk
 - Automated Table of Contents driven by Word heading styles
 - Custom KPI cards, callout boxes, and status-badge tables
-- Native chart embedding (matplotlib-generated, print-ready PNGs)
+- High-resolution chart embedding, print-ready visualizations
 - Consistent headers, footers, automatic page numbering, section breaks
-- Fully editable output — no flattened text, no images-as-text
+- Editable document structure — text, tables, styles, headings, and layout remain editable; charts are embedded as images
 
 ## Preview
 
@@ -76,5 +76,5 @@ This is a portfolio demonstration project using entirely fictional company data.
 
 ---
 
-**Author:** Serhii — freelance Python & document automation developer.
+**Author:** Serhii — Data & Document Automation Specialist | Excel, SQL, Power BI & Python.
 Available for custom Word/Excel/PDF report automation projects on [Upwork] and [Fiverr].
