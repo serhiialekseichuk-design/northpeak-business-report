@@ -35,7 +35,7 @@ const doc = new Document({
         type: SectionType.NEXT_PAGE,
         page: {
           size: { width: PAGE_W, height: PAGE_H },
-          margin: { top: 0, bottom: 0, left: 0, right: 0 },
+          margin: { top: 0, bottom: 0, left: 0, right: 0, header: 0, footer: 0 },
         },
       },
       headers: { default: blankHeader },
