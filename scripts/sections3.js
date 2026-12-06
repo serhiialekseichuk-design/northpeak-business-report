@@ -155,10 +155,10 @@ const roadmap = [
       insideHorizontal: { style: BorderStyle.NONE }, insideVertical: { style: BorderStyle.NONE },
     },
     rows: [new TableRow({ children: [
-      roadmapQuarter("Q1", "Foundation", ["Complete automation phase two", "Deploy unified KPI dashboards", "Hire regional success managers"]),
-      roadmapQuarter("Q2", "Acceleration", ["Automation rate reaches 70%", "Launch enterprise retention program", "Finalize EU market entry plan"]),
+      roadmapQuarter("Q1", "Foundation", ["Pilot automation phase two", "Deploy unified KPI dashboards", "Hire regional success managers"]),
+      roadmapQuarter("Q2", "Acceleration", ["Complete phase two and target 70% automation", "Launch enterprise retention program", "Finalize EU market entry plan"]),
       roadmapQuarter("Q3", "Expansion", ["Open two new European markets", "Scale Automation Solutions line", "Mid-year performance review"]),
-      roadmapQuarter("Q4", "Consolidation", ["Retention target review (93%)", "FY2027 budget planning", "Annual strategy refresh"]),
+      roadmapQuarter("Q4", "Consolidation", ["Retention target review (93%)", "FY2028 budget planning", "Annual strategy refresh"]),
     ]})],
   }),
   new Paragraph({ children: [new PageBreak()] }),

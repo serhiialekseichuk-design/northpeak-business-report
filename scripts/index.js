@@ -29,7 +29,8 @@ const coverTable = new Table({
   },
   rows: [
     new TableRow({
-      height: { value: PAGE_H, rule: "atLeast" },
+      // Word places the section-break paragraph after this table on the cover.
+      height: { value: PAGE_H - 1600, rule: "atLeast" },
       children: [
         new TableCell({
           width: { size: 2600, type: WidthType.DXA },

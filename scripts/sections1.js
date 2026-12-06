@@ -43,15 +43,15 @@ const execSummary = [
     },
     rows: [
       new TableRow({ children: [
-        kpiCard("Revenue", "$8.4M", "▲ +18.6% YoY", NAVY),
+        kpiCard("Revenue", "$8.4M", "▲ +13.5% YoY", NAVY),
         kpiCard("Operating Profit", "$1.72M", "▲ +17.8% YoY", TEAL),
         kpiCard("Customer Retention", "91%", "▲ +3 pts YoY", NAVY),
-        kpiCard("Customer Growth", "+24%", "New accounts added", GOLD),
+        kpiCard("Customer Growth", "+24%", "Active accounts YoY", GOLD),
       ]}),
     ],
   }),
   new Paragraph({ spacing: { before: 260 }, children: [] }),
-  calloutBox("Key Insight", "Revenue growth was broad-based across all regions, but Europe and Asia-Pacific together contributed over 45% of net new revenue — validating the international expansion thesis set out in the 2025 strategic plan."),
+  calloutBox("Key Insight", "Europe and Asia-Pacific generated $4.2M combined, exactly half of FY2026 revenue."),
   new Paragraph({ children: [new PageBreak()] }),
 ];
 

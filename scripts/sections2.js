@@ -48,7 +48,7 @@ function dataTable(headers, rows, widths) {
 // ---------- FINANCIAL PERFORMANCE ----------
 const financialPerformance = [
   heading("Financial Performance", HeadingLevel.HEADING_1, { underline: true }),
-  body("NorthPeak has delivered five consecutive years of double-digit revenue growth, supported by expanding margins as the business scales its delivery model and automates lower-value operational work."),
+  body("Revenue rose each year from FY2022 through FY2026. Annual revenue growth increased from 7.2% in FY2025 to 13.5% in FY2026."),
   dataTable(
     ["Year", "Revenue", "Expenses", "Profit", "Growth"],
     [
@@ -76,7 +76,7 @@ const financialPerformance = [
 // ---------- SALES PERFORMANCE ----------
 const salesPerformance = [
   heading("Sales Performance", HeadingLevel.HEADING_1, { underline: true }),
-  body("Regional diversification continued to be a core growth driver in FY2026. North America remains the largest market, but Europe and Asia-Pacific posted the fastest year-over-year growth, each expanding client rosters by more than 20%."),
+  body("North America was the largest region in FY2026 at $3.4M, followed by Europe at $2.6M and Asia-Pacific at $1.6M."),
   new Paragraph({
     alignment: AlignmentType.CENTER, spacing: { before: 120 },
     children: [new ImageRun({ data: fs.readFileSync("chart_sales_region.png"), type: "png", transformation: { width: 560, height: 265 } })],
@@ -89,17 +89,17 @@ const salesPerformance = [
     new TextRun({ text: "Sales by Product Category", font: FONT_HEAD, size: 24, color: NAVY, bold: true }),
   ]}),
   dataTable(
-    ["Category", "Revenue", "Share of Total", "YoY Growth"],
+    ["Category", "Revenue", "Share of Total"],
     [
-      ["Advisory & Consulting", "$3.36M", "40%", "+11.4%"],
-      ["Managed Reporting", "$2.52M", "30%", "+19.8%"],
-      ["Automation Solutions", "$1.68M", "20%", "+28.3%"],
-      ["Training & Enablement", "$0.84M", "10%", "+9.6%"],
+      ["Advisory & Consulting", "$3.36M", "40%"],
+      ["Managed Reporting", "$2.52M", "30%"],
+      ["Automation Solutions", "$1.68M", "20%"],
+      ["Training & Enablement", "$0.84M", "10%"],
     ],
-    [3600, 2200, 2200, 2200]
+    [4700, 2800, 2700]
   ),
   new Paragraph({ spacing: { before: 260 }, children: [] }),
-  calloutBox("Best Performing Segment", "Automation Solutions was the fastest-growing product category for the second consecutive year, reflecting strong client demand for reporting and workflow automation — directly aligned with NorthPeak's 2026 strategic priorities."),
+  calloutBox("Revenue mix", "Advisory & Consulting and Managed Reporting contributed $5.88M, or 70% of FY2026 revenue."),
   new Paragraph({ children: [new PageBreak()] }),
 ];
 
