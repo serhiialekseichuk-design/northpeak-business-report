@@ -1,32 +1,45 @@
-# NorthPeak Business Performance Report · BusinessFlow
+# NorthPeak Business Performance Report
 
-NorthPeak is a fictional company used to demonstrate automated business reporting. The 14-page sample combines an executive summary, financial and operating results, a strategic roadmap and an updateable table of contents.
+## Project Overview
 
-- [Editable Word report](output/NorthPeak_Business_Performance_Report_2026.docx)
-- [PDF preview](output/NorthPeak_Business_Performance_Report_2026.pdf)
+NorthPeak is a fictional business used to demonstrate automated reporting. The project turns sample financial, customer and operating figures into an editable report for a management or operations team.
 
-## Preview
+[Download the editable Word report](output/NorthPeak_Business_Performance_Report_2026.docx) · [Open the PDF preview](output/NorthPeak_Business_Performance_Report_2026.pdf)
 
-![NorthPeak report cover](screenshots/cover.jpg)
+## Technologies
+
+Python with Matplotlib and NumPy generates the charts and cover artwork. Node.js with the `docx` library assembles the Word report. The published PDF was exported with Microsoft Word after updating the table of contents.
+
+## Inputs and Outputs
+
+- [The Python chart script](scripts/make_charts.py) uses fictional revenue, regional sales and customer metrics. The report's figures, narrative and tables are in the [Word sections](scripts/).
+- The generator writes an editable DOCX with headings, a table of contents, **19 Word table elements** and **4 embedded images**. The table count includes tables used for layout.
+- The provided Word layout and PDF each span **14 A4 pages** in the checked Microsoft Word rendering. The PDF preserves the layout for sharing.
+
+## Business Value
+
+The generator provides a repeatable starting point for assembling management reports. The editable DOCX lets a team revise figures, narrative and tables before exporting a delivery copy.
+
+## How to Run
+
+Use Python 3.12 or later and Node.js 24 (the major version used in verification). Run these commands from the repository root. Use a Python virtual environment for the Python dependencies.
+
+```bash
+python -m pip install -r requirements.txt
+npm ci
+python scripts/make_charts.py
+python scripts/make_cover.py
+npm run build:word
+```
+
+Open `NorthPeak_Business_Performance_Report_2026.docx` in Word. On the contents page, select **Update Table → Update entire table**. Export a PDF using **File → Save As → PDF**. The supplied example files in `output/` are ready to open.
+
+## Screenshots
+
+![Cover page of the NorthPeak sample report](screenshots/cover.jpg)
 
 [Executive summary](screenshots/executive-summary.jpg) · [Financial performance](screenshots/financial-performance.jpg) · [Strategic roadmap](screenshots/roadmap.jpg)
 
-## Build the Word report
+## Limitations
 
-Run the commands from the repository root. The sample was checked with Node.js 24, Python 3.14, NumPy 2.5.1, Matplotlib 3.11.1 and `docx` 9.6.1.
-
-```bash
-python -m pip install numpy==2.5.1 matplotlib==3.11.1
-npm install --no-save docx@9.6.1
-python scripts/make_charts.py
-python scripts/make_cover.py
-node scripts/assemble.js
-```
-
-The Python scripts create three charts and the cover artwork. The JavaScript entry point writes `NorthPeak_Business_Performance_Report_2026.docx` in the repository root.
-
-Open the generated document in Microsoft Word and update the table of contents. Use **File → Save As → PDF** to make a PDF copy.
-
-## Adapt the sample
-
-Change the chart values in `scripts/make_charts.py` and keep the matching figures in the Word sections consistent. The layout and styles are in `scripts/build.js`, `scripts/index.js` and `scripts/assemble.js`.
+The report uses fictional sample inputs embedded in the source files. When adapting the demonstration, update the chart inputs and the matching Word tables and narrative together. Word fields and pagination depend on the renderer and available fonts.

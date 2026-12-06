@@ -1,0 +1,11 @@
+{
+  "name": "northpeak-business-report",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build:word": "node scripts/assemble.js"
+  },
+  "dependencies": {
+    "docx": "9.6.1"
+  }
+}
